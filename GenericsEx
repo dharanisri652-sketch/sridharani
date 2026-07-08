@@ -1,0 +1,17 @@
+class GenericsEx{
+    Object value;
+    public void set(Object value){
+        this.value=value;
+    }
+    public Object get(){
+        return value;
+    }
+}
+public class GenericsEx {
+    public static void main(String[]args) {
+        Box b=new Box();
+        b.set("Hello");
+        String s=(String)b.get();
+        System.out.println(s);
+    }
+}
